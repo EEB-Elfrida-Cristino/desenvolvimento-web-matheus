@@ -1,0 +1,107 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    background-color: #efe8db;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 60px;
+
+}
+
+.logo{
+    height: 50px;
+    width: 50px;
+    margin-right: 20px;
+}
+
+.infos{
+    display: flex;
+}
+
+.info{
+    margin-right: 20px;
+    font-weight: bold;
+
+}
+
+main{
+    width: 10vw;
+    padding: 150px 200px 150px 200px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.section1{
+    display: flex;
+    flex-direction: row;
+    padding-bottom: 400px;
+}
+
+.brownie1{
+    border-radius: 20px;
+    height: 550px;
+    align-self: flex-end;
+}
+
+.intro{
+    margin-top: 50px;
+    margin-right: 85px;
+    width: 800px;
+}
+
+button{
+    padding: 10px 20px;
+    background-color: #BB4D00;
+    color: white;
+    border-radius: 5px;
+    border: 1px solid black;
+
+}
+
+#botao2{
+    background-color: #FFFF;
+    color: black;
+    margin-left: 10px;
+
+}
+
+.intro h1{
+    font-family: sans-serif;
+    width: 700px;
+    font-size: 60px;
+}
+
+.intro p{
+    font-size: 20px;
+    color: gray;
+    margin-bottom: 60px;
+}
+.lema{
+    background-color: #FEF3C6;
+    width: 300px;
+    padding: 10px;
+    border-radius: 40px;
+    text-align: center;
+}
+
+.section2{
+    text-align: center;
+    width: 80vw;
+}
+
+.section2 h2{
+    font-size: 40px;
+    font-family:none
+
+}
+
+
+
+
