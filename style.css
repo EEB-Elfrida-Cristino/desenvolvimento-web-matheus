@@ -102,6 +102,19 @@ button{
 
 }
 
+.produtos{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 30px;
+}
+
+.produto{
+    box-shadow: 5px;
+    height: 500px;
+    background-color: #e1e;
+    border-radius: 15px ;
+}
+
 
 
 
